@@ -142,10 +142,10 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 
 <!-- TECHPULSE:START -->
 
-- 📰 [2026-12-08] Tech News Digest — AI & dev top stories
-- 🗓️ [2026-12-07] Daily Index — All feeds archived & indexed
-- 📚 [2026-12-07] Learning Pick — Best resource of the day
-- 📊 [2026-12-07] Market Pulse — AI jobs & skills in demand
+- 🗓️ [2026-12-08] Daily Index — All feeds archived & indexed
+- 📚 [2026-12-08] Learning Pick — Best resource of the day
+- 📊 [2026-12-08] Market Pulse — AI jobs & skills in demand
+- 🔐 [2026-12-08] Security Pulse — CVEs & advisories summarized
 
 > 🔄 Pulled live from [`techpulse-daily`](https://github.com/aredwan-xyz/techpulse-daily) — my AI intelligence feed, regenerated every day.
 
@@ -159,7 +159,7 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 
 <!-- LATEST_BUILDS:START -->
 
-🐍 **[techpulse-daily](https://github.com/aredwan-xyz/techpulse-daily)** — TechPulse Daily Digest is an AI automated daily intelligence feed for developers and engineers. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _24m ago_<br>🌐 **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _7h ago_<br>🟨 **[viralengine-daily](https://github.com/aredwan-xyz/viralengine-daily)** — Self-updating content site: a daily GitHub Action pulls real trending items, an AI writes grou… &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _14h ago_<br>🐍 **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** — Faceless AI video automation — generates & posts short-form videos daily on a free stack (Groq… &nbsp;·&nbsp; ⭐ 13 &nbsp;·&nbsp; _18h ago_<br>🐍 **[ai-news-tracker](https://github.com/aredwan-xyz/ai-news-tracker)** — Automatically fetches and archives daily AI news from top sources using GitHub Actions. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _20h ago_<br>🐍 **[remote-jobs-ai-curator](https://github.com/aredwan-xyz/remote-jobs-ai-curator)** — Every remote AI job on the internet — automatically tracked, curated & committed daily. A Code… &nbsp;·&nbsp; _21h ago_
+🟨 **[viralengine-daily](https://github.com/aredwan-xyz/viralengine-daily)** — Self-updating content site: a daily GitHub Action pulls real trending items, an AI writes grou… &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _3h ago_<br>🐍 **[techpulse-daily](https://github.com/aredwan-xyz/techpulse-daily)** — TechPulse Daily Digest is an AI automated daily intelligence feed for developers and engineers. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _5h ago_<br>🐍 **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** — Faceless AI video automation — generates & posts short-form videos daily on a free stack (Groq… &nbsp;·&nbsp; ⭐ 13 &nbsp;·&nbsp; _5h ago_<br>🐍 **[ai-news-tracker](https://github.com/aredwan-xyz/ai-news-tracker)** — Automatically fetches and archives daily AI news from top sources using GitHub Actions. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _7h ago_<br>🐍 **[remote-jobs-ai-curator](https://github.com/aredwan-xyz/remote-jobs-ai-curator)** — Every remote AI job on the internet — automatically tracked, curated & committed daily. A Code… &nbsp;·&nbsp; _8h ago_<br>🌐 **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _16h ago_
 
 <!-- LATEST_BUILDS:END -->
 
@@ -172,8 +172,8 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 <!-- ACTIVITY:START -->
 
 - 📦 Pushed `6` commits to **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _1d ago_
-- 📦 Pushed `2` commits to **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _11d ago_
-- ✨ Created branch in **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _11d ago_
+- 📦 Pushed `2` commits to **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _12d ago_
+- ✨ Created branch in **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _12d ago_
 - ✨ Created branch in **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _12d ago_
 - 📦 Pushed `1` commit to **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** &nbsp;·&nbsp; _13d ago_
 
@@ -356,7 +356,7 @@ Best fit: a problem nobody's solved yet.
 
 <!-- UPDATED:START -->
 
-<sub>🔄 Last refreshed 2026-12-08 17:44 UTC · auto-updates every 6h via GitHub Actions</sub>
+<sub>🔄 Last refreshed 2026-12-09 03:18 UTC · auto-updates every 6h via GitHub Actions</sub>
 
 <!-- UPDATED:END -->
 
