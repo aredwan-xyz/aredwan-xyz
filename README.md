@@ -142,10 +142,10 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 
 <!-- TECHPULSE:START -->
 
-- 📰 [2026-12-23] Tech News Digest — AI & dev top stories
-- 🗓️ [2026-12-22] Daily Index — All feeds archived & indexed
-- 📚 [2026-12-22] Learning Pick — Best resource of the day
-- 📊 [2026-12-22] Market Pulse — AI jobs & skills in demand
+- 🗓️ [2026-12-23] Daily Index — All feeds archived & indexed
+- 📚 [2026-12-23] Learning Pick — Best resource of the day
+- 📊 [2026-12-23] Market Pulse — AI jobs & skills in demand
+- 🔐 [2026-12-23] Security Pulse — CVEs & advisories summarized
 
 > 🔄 Pulled live from [`techpulse-daily`](https://github.com/aredwan-xyz/techpulse-daily) — my AI intelligence feed, regenerated every day.
 
@@ -159,7 +159,7 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 
 <!-- LATEST_BUILDS:START -->
 
-🐍 **[techpulse-daily](https://github.com/aredwan-xyz/techpulse-daily)** — TechPulse Daily Digest is an AI automated daily intelligence feed for developers and engineers. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _21m ago_<br>📦 **[codebeez-innovation-resources](https://github.com/aredwan-xyz/codebeez-innovation-resources)** — The most comprehensive AI, Innovation & Technology resource hub by CodeBeez &nbsp;·&nbsp; _6h ago_<br>🟨 **[viralengine-daily](https://github.com/aredwan-xyz/viralengine-daily)** — Self-updating content site: a daily GitHub Action pulls real trending items, an AI writes grou… &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _17h ago_<br>🐍 **[ai-news-tracker](https://github.com/aredwan-xyz/ai-news-tracker)** — Automatically fetches and archives daily AI news from top sources using GitHub Actions. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _21h ago_<br>🐍 **[remote-jobs-ai-curator](https://github.com/aredwan-xyz/remote-jobs-ai-curator)** — Every remote AI job on the internet — automatically tracked, curated & committed daily. A Code… &nbsp;·&nbsp; _22h ago_<br>🐍 **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** — Faceless AI video automation — generates & posts short-form videos daily on a free stack (Groq… &nbsp;·&nbsp; ⭐ 15 &nbsp;·&nbsp; _2d ago_
+🟨 **[viralengine-daily](https://github.com/aredwan-xyz/viralengine-daily)** — Self-updating content site: a daily GitHub Action pulls real trending items, an AI writes grou… &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _3h ago_<br>🐍 **[techpulse-daily](https://github.com/aredwan-xyz/techpulse-daily)** — TechPulse Daily Digest is an AI automated daily intelligence feed for developers and engineers. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _5h ago_<br>🐍 **[ai-news-tracker](https://github.com/aredwan-xyz/ai-news-tracker)** — Automatically fetches and archives daily AI news from top sources using GitHub Actions. &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; _7h ago_<br>🐍 **[remote-jobs-ai-curator](https://github.com/aredwan-xyz/remote-jobs-ai-curator)** — Every remote AI job on the internet — automatically tracked, curated & committed daily. A Code… &nbsp;·&nbsp; _7h ago_<br>📦 **[codebeez-innovation-resources](https://github.com/aredwan-xyz/codebeez-innovation-resources)** — The most comprehensive AI, Innovation & Technology resource hub by CodeBeez &nbsp;·&nbsp; _15h ago_<br>🐍 **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** — Faceless AI video automation — generates & posts short-form videos daily on a free stack (Groq… &nbsp;·&nbsp; ⭐ 15 &nbsp;·&nbsp; _3d ago_
 
 <!-- LATEST_BUILDS:END -->
 
@@ -171,11 +171,11 @@ A free, evidence-based learning platform for anyone exploring or deepening their
 
 <!-- ACTIVITY:START -->
 
-- 📦 Pushed `11` commits to **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _5d ago_
-- 📦 Pushed `2` commits to **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _26d ago_
-- ✨ Created branch in **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _26d ago_
-- ✨ Created branch in **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _26d ago_
-- 📦 Pushed `1` commit to **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** &nbsp;·&nbsp; _27d ago_
+- 📦 Pushed `11` commits to **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _6d ago_
+- 📦 Pushed `2` commits to **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _27d ago_
+- ✨ Created branch in **[hq](https://github.com/aredwan-xyz/hq)** &nbsp;·&nbsp; _27d ago_
+- ✨ Created branch in **[HyperlocalX](https://github.com/aredwan-xyz/HyperlocalX)** &nbsp;·&nbsp; _27d ago_
+- 📦 Pushed `1` commit to **[video-autopilot](https://github.com/aredwan-xyz/video-autopilot)** &nbsp;·&nbsp; _28d ago_
 
 <!-- ACTIVITY:END -->
 
@@ -356,7 +356,7 @@ Best fit: a problem nobody's solved yet.
 
 <!-- UPDATED:START -->
 
-<sub>🔄 Last refreshed 2026-12-23 13:11 UTC · auto-updates every 6h via GitHub Actions</sub>
+<sub>🔄 Last refreshed 2026-12-23 22:37 UTC · auto-updates every 6h via GitHub Actions</sub>
 
 <!-- UPDATED:END -->
 
